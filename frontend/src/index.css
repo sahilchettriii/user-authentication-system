@@ -1,0 +1,46 @@
+:root {
+  --bg: #0b0b12;
+  --card: #12111b;
+  --border: #2a2840;
+  --primary: #6d3ffb;
+  --text: #ffffff;
+  --muted: #9693ab;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px 38px;
+  background:
+    radial-gradient(circle at top left, #33207a 0, transparent 30%),
+    radial-gradient(circle at bottom right, #33207a 0, transparent 30%),
+    var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  text-align: center;
+}
+
+.logo { font-size: 64px; line-height: 1; }
+.logo span { color: var(--primary); }
+.title { font-size: 36px; margin-top: 24px; }
+.subtitle { color: var(--muted); margin-top: 8px; }
